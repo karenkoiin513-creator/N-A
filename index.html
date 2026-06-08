@@ -1,0 +1,142 @@
+"}
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دعوتنامه نامزدی نادیا شیخ و آرش بذرگری</title>
+
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#f8f1e7,#ead7b5);
+font-family:Tahoma,sans-serif;
+overflow:hidden;
+}
+
+.note{
+position:absolute;
+top:25px;
+text-align:center;
+color:#8a6a2f;
+font-size:16px;
+}
+
+.envelope{
+position:relative;
+width:360px;
+height:240px;
+cursor:pointer;
+}
+
+.flap{
+position:absolute;
+top:0;
+left:0;
+border-left:180px solid transparent;
+border-right:180px solid transparent;
+border-top:130px solid #caa45d;
+transform-origin:top;
+transition:1s;
+z-index:3;
+}
+
+.base{
+position:absolute;
+bottom:0;
+width:360px;
+height:190px;
+background:#d9bf87;
+border-radius:10px;
+}
+
+.card{
+position:absolute;
+left:20px;
+bottom:20px;
+width:320px;
+height:500px;
+background:#fffdf8;
+border:2px solid #d6b46b;
+border-radius:18px;
+padding:20px;
+box-sizing:border-box;
+box-shadow:0 12px 30px rgba(0,0,0,.15);
+transform:translateY(260px);
+transition:1s;
+z-index:2;
+text-align:center;
+}
+
+.open .flap{
+transform:rotateX(180deg);
+}
+
+.open .card{
+transform:translateY(-180px);
+}
+
+h1,h2{
+color:#b08a3c;
+}
+
+.line{
+height:1px;
+background:#d6b46b;
+margin:15px 0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="note">
+💍 برای باز کردن دعوتنامه روی پاکت لمس کنید 💍
+</div>
+
+<div class="envelope" onclick="this.classList.toggle('open')">
+
+<div class="flap"></div>
+
+<div class="base"></div>
+
+<div class="card">
+
+<h1>مراسم نامزدی</h1>
+
+<h2>نادیا شیخ و آرش بذرگری</h2>
+
+<p>
+با شکر و سپاس از خداوند مهربان،
+آغاز فصل تازه‌ای از زندگی‌مان را در کنار عزیزانمان جشن می‌گیریم.
+</p>
+
+<div class="line"></div>
+
+<p><b>📅 یکشنبه ۲۴ خرداد</b></p>
+
+<p><b>🕗 ساعت ۸:۳۰ تا ۱۱ شب</b></p>
+
+<div class="line"></div>
+
+<p>
+📍 زیباشهر، منطقه ۶، بلوار جانبازان<br>
+روبه‌روی برج‌های الهیه<br>
+ساختمان بیتاکیش، طبقه سوم<br>
+تالار مشاهیر
+</p>
+
+<div class="line"></div>
+
+<p style="color:#b08a3c;font-weight:bold">
+حضور گرم شما زینت‌بخش جشن ما خواهد بود ✨
+</p>
+
+</div>
+</div>
+
+</body>
